@@ -1,42 +1,86 @@
-# Amulya M.G — AI & ML Developer Portfolio
+# Amulya Portfolio Webpage (`Amulya-portfolio-webpage`)
 
-> A responsive personal developer website showcasing machine learning models, computer vision architectures, verified academic milestones, and ATS-optimized resume downloads.
+A responsive personal portfolio website built with React, TypeScript, Vite, Tailwind CSS, and shadcn/ui.
 
-[![React](https://img.shields.io/badge/React-18-61DAFB.svg)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38B2AC.svg)](https://tailwindcss.com/)
+> **Status:** Active frontend web application (`npm run lint` and `npm run build` verified passing).
 
 ---
 
-## Executive Overview
+## Table of Contents
 
-A modern, accessible software engineering portfolio website designed and developed for Amulya M.G. Built with React 18 and Tailwind CSS, the platform highlights machine learning repositories, computer vision implementations, verified academic achievements, and an embedded ATS-friendly resume download.
-
----
-
-## Core Capabilities & Features
-
-- **Curated Machine Learning Portfolio:** Highlighting computer vision, deep learning, and data engineering projects.
-- **Direct Resume Download:** Embedded verified PDF download (`public/ATS Friendly Resume Amulya MG.pdf`).
-- **Responsive Dark/Light Aesthetics:** Smooth mobile-first layout optimized for recruiter review.
-- **Social & Professional Integration:** Direct verified links to GitHub and LinkedIn profiles.
+- [Overview](#overview)
+- [Routes & Stack](#routes--stack)
+- [Project Structure](#project-structure)
+- [Setup & Run](#setup--run)
+- [Verification](#verification)
+- [Attribution](#attribution)
 
 ---
 
-## Setup & Installation
+## Overview
 
-```bash
-git clone https://github.com/StratagemVX/Amulya-portfolio-webpage.git
-cd Amulya-portfolio-webpage
-npm install
-npm run dev
+`Amulya-portfolio-webpage` presents a single-page portfolio experience (`/` -> `src/pages/Index.tsx`) with a fallback `NotFound` route (`*`), styled with Tailwind CSS and Radix/shadcn UI primitives.
+
+---
+
+## Routes & Stack
+
+| Route | Component | Purpose |
+|---|---|---|
+| `/` | `src/pages/Index.tsx` | Main portfolio landing page |
+| `*` | `src/pages/NotFound.tsx` | 404 fallback view |
+
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS, shadcn/ui, `lucide-react`
+- **Config:** `supabase/config.toml` present (no active Edge Functions or SQL migrations in `supabase/`)
+
+---
+
+## Project Structure
+
+```text
+Amulya-portfolio-webpage/
+├── public/
+├── src/
+│   ├── components/
+│   ├── hooks/
+│   ├── pages/
+│   │   ├── Index.tsx
+│   │   └── NotFound.tsx
+│   ├── App.tsx
+│   └── main.tsx
+├── supabase/config.toml
+├── package.json
+└── README.md
 ```
 
 ---
 
-## Contributor Attribution & Profile
+## Setup & Run
 
-- **Portfolio Subject:** Amulya M.G
-- **Engineering Contributor:** Chethan Kumar B S (`StratagemVX`)
+```bash
+npm ci
+npm run dev
+```
+
+Build and lint:
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+---
+
+## Verification
+
+Verified on Node `v22.14.0`:
+- `npm ci` — **Passed**
+- `npm run lint` — **Passed** (`0` errors, `7` warnings)
+- `npm run build` — **Passed** (`dist/` built in `18.04s`)
+
+---
+
+## Attribution
+
+- **Author:** Chethan Kumar B S (`StratagemVX`)
 - **GitHub:** [https://github.com/StratagemVX](https://github.com/StratagemVX)
-- **Portfolio:** [https://chethan-kumar-portfolio.vercel.app/](https://chethan-kumar-portfolio.vercel.app/)
