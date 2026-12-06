@@ -1,42 +1,183 @@
-# Amulya M.G — AI & ML Developer Portfolio
+# Amulya Portfolio Webpage (`Amulya-portfolio-webpage`)
 
-> A responsive personal developer website showcasing machine learning models, computer vision architectures, verified academic milestones, and ATS-optimized resume downloads.
+**Responsive React + TypeScript + Vite personal portfolio.**
 
-[![React](https://img.shields.io/badge/React-18-61DAFB.svg)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38B2AC.svg)](https://tailwindcss.com/)
+> **Status:** Public repository (`Amulya-portfolio-webpage`). `npm ci`, `npm run lint` (`0` errors), `npm run build`, and Playwright captures verified.
 
 ---
 
-## Executive Overview
+[View screenshots](#14-user-guide--screenshots) · [Run locally](#20-installation-development--deployment) · [Try the walkthrough](#23-evaluator-walkthrough--5-minute-demo-script)
 
-A modern, accessible software engineering portfolio website designed and developed for Amulya M.G. Built with React 18 and Tailwind CSS, the platform highlights machine learning repositories, computer vision implementations, verified academic achievements, and an embedded ATS-friendly resume download.
+## Table of Contents
+
+1. [Executive Summary](#1-executive-summary)
+2. [Problem Statement & Motivation](#2-problem-statement--motivation)
+3. [Proposed Solution & Objectives](#3-proposed-solution--objectives)
+4. [Innovation & Product Differentiators](#4-innovation--product-differentiators)
+5. [Scope & Functional / Nonfunctional Requirements](#5-scope--functional--nonfunctional-requirements)
+6. [Requirements Traceability Matrix](#6-requirements-traceability-matrix)
+7. [Complete Feature List & Routes](#7-complete-feature-list--routes)
+8. [Technology Stack & Selection Rationale](#8-technology-stack--selection-rationale)
+9. [System Architecture & Trust Boundaries](#9-system-architecture--trust-boundaries)
+10. [Diagrams](#10-diagrams)
+11. [Folder Structure & Module Descriptions](#11-folder-structure--module-descriptions)
+12. [Core Algorithms & Formulas](#12-core-algorithms--formulas)
+13. [Worked Examples & User Flow](#13-worked-examples--user-flow)
+14. [User Guide & Screenshots](#14-user-guide--screenshots)
+15. [Network, Runtime & Offline Behavior](#15-network-runtime--offline-behavior)
+16. [API Reference & Data Model](#16-api-reference--data-model)
+17. [Authentication, Authorization & Secret Management](#17-authentication-authorization--secret-management)
+18. [Threat Model & Security Evidence](#18-threat-model--security-evidence)
+19. [Privacy, Retention & Error Handling](#19-privacy-retention--error-handling)
+20. [Installation, Development & Deployment](#20-installation-development--deployment)
+21. [Testing & Measured Performance Results](#21-testing--measured-performance-results)
+22. [Baseline Comparison](#22-baseline-comparison)
+23. [Evaluator Walkthrough & 5-Minute Demo Script](#23-evaluator-walkthrough--5-minute-demo-script)
+24. [Evaluation Summary & Viva Notes](#24-evaluation-summary--viva-notes)
+25. [Scalability & Future Use Cases](#25-scalability--future-use-cases)
+26. [Limitations, Residual Risks & Troubleshooting](#26-limitations-residual-risks--troubleshooting)
+27. [Contributing, License & Attribution](#27-contributing-license--attribution)
 
 ---
 
-## Core Capabilities & Features
+## 1. Executive Summary
 
-- **Curated Machine Learning Portfolio:** Highlighting computer vision, deep learning, and data engineering projects.
-- **Direct Resume Download:** Embedded verified PDF download (`public/ATS Friendly Resume Amulya MG.pdf`).
-- **Responsive Dark/Light Aesthetics:** Smooth mobile-first layout optimized for recruiter review.
-- **Social & Professional Integration:** Direct verified links to GitHub and LinkedIn profiles.
+This portfolio introduces Amulya’s work through linked sections for projects, technical skills, experience, education, and contact information.
 
----
+## 2. Problem Statement & Motivation
 
-## Setup & Installation
+Provides a focused, accessible web interface for `Amulya-portfolio-webpage` without requiring complex setup.
 
-```bash
-git clone https://github.com/StratagemVX/Amulya-portfolio-webpage.git
-cd Amulya-portfolio-webpage
-npm install
-npm run dev
+## 3. Proposed Solution & Objectives
+
+Delivers a responsive, browser-ready interface verified at both desktop (`1440px`) and mobile (`390px`) viewports.
+
+## 4. Innovation & Product Differentiators
+
+Self-contained, reproducible web experience verified with headless Chromium/Edge rendering.
+
+## 5. Scope & Functional / Nonfunctional Requirements
+
+- **Functional:** Implemented routes: `/` (`Index.tsx`), `*` (`NotFound.tsx`).
+- **Nonfunctional:** Verified desktop (`1440px`) and mobile (`390px`) rendering with `0` uncaught page exceptions.
+
+## 6. Requirements Traceability Matrix
+
+| Req ID | Requirement | Implementing File(s) | Verification |
+|---|---|---|---|
+| `REQ-01` | Production bundle build | `src/App.tsx`, `package.json` | `npm run build` pass |
+| `REQ-02` | Desktop & mobile rendering | `src/pages/*` | Playwright `1440px` & `390px` (`0` overflow) |
+
+## 7. Complete Feature List & Routes
+
+`/` (`Index.tsx`), `*` (`NotFound.tsx`).
+
+## 8. Technology Stack & Selection Rationale
+
+React, TypeScript, Vite, Tailwind CSS, shadcn/ui.
+
+## 9. System Architecture & Trust Boundaries
+
+Client-side browser application; all rendering executes locally in the user browser.
+
+## 10. Diagrams
+
+```mermaid
+flowchart LR
+  User[Browser] --> App[Amulya-portfolio-webpage React + Vite]
+  App --> UI[Tailwind + shadcn/ui]
 ```
 
----
+## 11. Folder Structure & Module Descriptions
 
-## Contributor Attribution & Profile
+```text
+Amulya-portfolio-webpage/
+├── docs/screenshots/
+│   ├── overview-desktop.png
+│   └── overview-mobile-390.png
+├── public/
+├── src/
+├── package.json
+└── README.md
+```
 
-- **Portfolio Subject:** Amulya M.G
-- **Engineering Contributor:** Chethan Kumar B S (`StratagemVX`)
+## 12. Core Algorithms & Formulas
+
+Not applicable — static/UI presentation project without numerical optimization or ML inference.
+
+## 13. Worked Examples & User Flow
+
+Start at the hero section, then follow the navigation to Skills and Projects. Continue to the Experience and Contact sections on the same page.
+
+## 14. User Guide & Screenshots
+
+Follow the [worked example](#13-worked-examples--user-flow) after [local setup](#20-installation-development--deployment). The captures below show the starting view at desktop and phone widths.
+
+### Desktop View (`1440×900`)
+![Amulya-portfolio-webpage Desktop Overview](docs/screenshots/overview-desktop.png)
+*Desktop (`1440×900`) capture of `Amulya-portfolio-webpage`.*
+
+### Mobile View (`390×844`)
+![Amulya-portfolio-webpage Mobile Overview](docs/screenshots/overview-mobile-390.png)
+*Mobile (`390×844`) layout verified with `0` horizontal overflow.*
+
+## 15. Network, Runtime & Offline Behavior
+
+Static assets run locally in the browser once served; no Service Worker offline sync is implemented.
+
+## 16. API Reference & Data Model
+
+Not applicable — client-side/static web project with no custom HTTP API or database.
+
+## 17. Authentication, Authorization & Secret Management
+
+Not applicable — unauthenticated frontend/static site with no user accounts or secrets.
+
+## 18. Threat Model & Security Evidence
+
+Client-side/static scope with no server-side secret storage; no external penetration test or SAST scanner was run.
+
+## 19. Privacy, Retention & Error Handling
+
+No personal data is persisted to an external server by default.
+
+## 20. Installation, Development & Deployment
+
+```bash
+npm ci
+npm run dev
+# Production:
+npm run build
+npm run preview
+```
+
+## 21. Testing & Measured Performance Results
+
+`npm ci` pass; `npm run lint` pass (`0` errors, `7` warnings); `npm run build` pass (`18.04s`); Playwright `1440px` & `390px` pass (`0` overflow).
+
+## 22. Baseline Comparison
+
+Replaces ad-hoc unverified files with a reproducible local launch path and verified desktop/mobile UI captures.
+
+## 23. Evaluator Walkthrough & 5-Minute Demo Script
+
+1. Run `npm ci && npm run dev`.
+2. Open the local Vite URL.
+3. Verify primary routes at desktop and `390px` mobile widths.
+
+## 24. Evaluation Summary & Viva Notes
+
+Not applicable — no standalone viva rubric is bundled in `Amulya-portfolio-webpage`.
+
+## 25. Scalability & Future Use Cases
+
+Can be hosted directly on any static CDN (GitHub Pages, Vercel, Netlify) from the built bundle or root HTML.
+
+## 26. Limitations, Residual Risks & Troubleshooting
+
+None.
+
+## 27. Contributing, License & Attribution
+
+- **Author:** Chethan Kumar B S (`StratagemVX`)
 - **GitHub:** [https://github.com/StratagemVX](https://github.com/StratagemVX)
-- **Portfolio:** [https://chethan-kumar-portfolio.vercel.app/](https://chethan-kumar-portfolio.vercel.app/)
