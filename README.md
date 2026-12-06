@@ -6,6 +6,8 @@
 
 ---
 
+[View screenshots](#14-user-guide--screenshots) · [Run locally](#20-installation-development--deployment) · [Try the walkthrough](#23-evaluator-walkthrough--5-minute-demo-script)
+
 ## Table of Contents
 
 1. [Executive Summary](#1-executive-summary)
@@ -40,7 +42,7 @@
 
 ## 1. Executive Summary
 
-`Amulya-portfolio-webpage` is a public React, TypeScript, Vite, Tailwind CSS, and shadcn/ui web application.
+This portfolio introduces Amulya’s work through linked sections for projects, technical skills, experience, education, and contact information.
 
 ## 2. Problem Statement & Motivation
 
@@ -105,9 +107,11 @@ Not applicable — static/UI presentation project without numerical optimization
 
 ## 13. Worked Examples & User Flow
 
-Build with `npm run build` and preview via `npm run preview` to inspect `Amulya-portfolio-webpage` locally.
+Start at the hero section, then follow the navigation to Skills and Projects. Continue to the Experience and Contact sections on the same page.
 
 ## 14. User Guide & Screenshots
+
+Follow the [worked example](#13-worked-examples--user-flow) after [local setup](#20-installation-development--deployment). The captures below show the starting view at desktop and phone widths.
 
 ### Desktop View (`1440×900`)
 ![Amulya-portfolio-webpage Desktop Overview](docs/screenshots/overview-desktop.png)
